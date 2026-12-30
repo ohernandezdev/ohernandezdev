@@ -10,7 +10,7 @@ I have a PC, a few AI agents and zero patience. When something is slow or annoyi
 
 **Everything you do with PDFs, in one small program.** It reads them, edits them, makes them from HTML and takes private data out of them.
 
-- 364 pages to Markdown in 0.44 s, 22 times as fast as the next one
+- 364 pages to Markdown in 0.4 s, 19 times as fast as the next one
 - Every table exact on more pages than any other tool we measured
 - One 11 MB binary. No Python, no Java, no models
 - For people and for AI agents
