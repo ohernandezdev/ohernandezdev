@@ -8,8 +8,6 @@ I have a PC, a few AI agents and zero patience. When something is slow or annoyi
 
 ## 🩸 [pdfblood](https://github.com/ohernandezdev/pdfblood)
 
-<a href="https://github.com/ohernandezdev/pdfblood"><img src="assets/pdfblood.gif" align="right" width="330" alt="A lease with black boxes over the names. Copy and paste still shows them. After pdfblood redact, which takes 9 ms, the pasted text says REMOVED"></a>
-
 **Everything you do with PDFs, in one small program.** It reads them, edits them, makes them from HTML and takes private data out of them.
 
 - 364 pages to Markdown in 0.44 s, 22 times as fast as the next one
@@ -23,7 +21,7 @@ npm install -g pdfblood
 
 **[Try it in your browser](https://ohernandezdev.github.io/pdfblood/)** · [![Stars](https://img.shields.io/github/stars/ohernandezdev/pdfblood?style=flat&color=c1121f&label=stars)](https://github.com/ohernandezdev/pdfblood/stargazers)
 
-<br clear="right">
+<p align="center"><a href="https://github.com/ohernandezdev/pdfblood"><img src="assets/pdfblood.gif" width="440" alt="A lease with black boxes over the names. Copy and paste still shows them. After pdfblood redact, which takes 9 ms, the pasted text says REMOVED"></a></p>
 
 ## Also on the bench
 
