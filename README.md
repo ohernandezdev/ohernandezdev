@@ -19,7 +19,7 @@ I have a PC, a few AI agents and zero patience. When something is slow or annoyi
 npm install -g pdfblood
 ```
 
-**[Try it in your browser](https://ohernandezdev.github.io/pdfblood/)** · [![Stars](https://img.shields.io/github/stars/ohernandezdev/pdfblood?style=flat&color=c1121f&label=stars)](https://github.com/ohernandezdev/pdfblood/stargazers)
+**[Try it in your browser](https://pdfblood.com)** · [![Stars](https://img.shields.io/github/stars/ohernandezdev/pdfblood?style=flat&color=c1121f&label=stars)](https://github.com/ohernandezdev/pdfblood/stargazers)
 
 <p align="center"><a href="https://github.com/ohernandezdev/pdfblood"><img src="assets/pdfblood.gif" width="440" alt="A lease with black boxes over the names. Copy and paste still shows them. After pdfblood redact, which takes 9 ms, the pasted text says REMOVED"></a></p>
 
