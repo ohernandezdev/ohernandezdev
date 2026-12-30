@@ -21,4 +21,4 @@ Lead Applied AI Engineer in FinTech, based in Valencia, Spain. I build AI produc
 
 ## Contact
 
-[hernandezbastos.es](https://hernandezbastos.es) · [LinkedIn](https://linkedin.com/in/omar-bastos) · [X @OmarBastos](https://x.com/OmarBastos)
+[hernandezbastos.es](https://hernandezbastos.es) · [LinkedIn](https://linkedin.com/in/omar-bastos) · [X @ohernandezdev](https://x.com/ohernandezdev) · [Ko-fi](https://ko-fi.com/ohernandez)
